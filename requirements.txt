@@ -1,0 +1,8 @@
+qiskit==0.45.0
+qiskit-aer==0.13.0
+qiskit-nature==0.7.0
+cryptography==41.0.0
+psutil==5.9.0
+numpy==1.24.0
+scipy==1.10.0
+matplotlib==3.8.0
